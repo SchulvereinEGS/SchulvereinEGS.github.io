@@ -20,16 +20,11 @@
     "text": "Wir sind der Schulverein der Elbe-Grundschule Tespe – ein Vorstand aus fünf Müttern. Wir finanzieren, was der Schuletat nicht hergibt: Spielgeräte, Bücher, Projekttage, Feste und die kleinen Extras, über die sich Kinder am meisten freuen.",
     "beitrag": "Mitglied werden kostet 15,00 € im Jahr – für die ganze Familie.",
     "naechster_termin": {
-      "titel": "Tespe Kinderbasar – Samstag, 28. November",
-      "text": "10 bis 14 Uhr in der Elbe-Grundschule Tespe. Früheinlass ab 9:30 Uhr für Schwangere und Eltern mit Tragebabys. Kaffee, Kuchen und Brezeln gibt es im Basar-Café."
+      "titel": "Kinoabend – Freitag, 18. Dezember",
+      "text": "Einlass 17:30 Uhr, Film ab 18 Uhr. Für alle Kinder unserer Schulvereinsmitglieder – bitte vorher unter Termine anmelden. Noch kein Mitglied? Einfach beitreten, dann seid ihr dabei."
     },
-    "gesucht": [
-      {
-        "titel": "Kinderbasar am Samstag, 28. November – wir brauchen noch Helfer:",
-        "text": "Aufsicht ab 9:30 Uhr, Kaffee & Kuchen, Kasse und ab 14 Uhr Abbau · Kuchen, Muffins und Brezeln fürs Basar-Café · Kleiderstangen zum Ausleihen. Auch eine Stunde hilft – und wer hilft, darf vor der Eröffnung stöbern."
-      }
-    ],
-    "gesucht_link": "Alle Infos unter Helfen"
+    "gesucht": "Gerade suchen wir keine Helfer – danke an alle, die beim Kinderbasar mit angepackt haben! Ihr habt eine Idee für ein Fest? Schreibt uns unter „Mehr“ → „Kontakt & Ideen“.",
+    "gesucht_link": ""
   },
   "mitglied": {
     "text": "Der Beitrag liegt bei 15,00 € im Jahr und gilt für die ganze Familie. Der Verein ist gemeinnützig, die Beiträge sind steuerlich abzugsfähig, und jeder Euro bleibt an unserer Schule.",
@@ -45,22 +40,11 @@
   },
   "termine": [
     {
-      "tag": "28",
-      "monat": "Nov",
-      "titel": "Tespe Kinderbasar",
-      "zeit": "10:00 bis 14:00 Uhr",
-      "text": "Früheinlass ab 9:30 Uhr für Schwangere und Eltern mit Tragebabys (max. 1 Begleitperson), ab 10 Uhr für alle.",
-      "hinweis": "Die Verkäuferanmeldung ist abgeschlossen. Für Samstag suchen wir aber noch Helfer: Aufsicht ab 9:30 Uhr, Café, Kasse und Abbau ab 14 Uhr – dazu Kuchenspenden und Kleiderstangen. Im Formular oben „Ich möchte helfen“ wählen.",
-      "status": "Helfer gesucht",
-      "knopf": "Als Helfer eintragen",
-      "formular": "https://tally.so/r/PdKO6b"
-    },
-    {
       "tag": "18",
       "monat": "Dez",
       "titel": "Kinoabend",
       "zeit": "Einlass 17:30 Uhr, Film ab 18 Uhr",
-      "text": "Nur für Vereinsmitglieder.",
+      "text": "Nur für Kinder von Schulvereinsmitgliedern – bitte vorher anmelden. Noch kein Mitglied? Ihr könnt direkt in der App beitreten.",
       "hinweis": "Popcorn, Nachos und Getränke gibt es für kleines Geld – bitte etwas Kleingeld mitgeben.",
       "status": "Nur für Mitglieder",
       "knopf": "Zur Anmeldung",
@@ -72,56 +56,18 @@
     "punkte": [],
     "knopf": "Helferformular öffnen",
     "formular": "https://tally.so/r/Ek9WXN",
-    "aufruf": [
-      {
-        "titel": "Tespe Kinderbasar – wir brauchen euch!",
-        "text": "Am Samstag, 28. November, ist es so weit – für den Basartag suchen wir noch helfende Hände. Auch eine Stunde hilft!",
-        "tage": [
-          {
-            "tag": "Samstag, 28.11.",
-            "zeit": "ab 9:30 Uhr",
-            "aufgaben": [
-              {
-                "was": "Aufsicht",
-                "wer": "5–6 Personen"
-              },
-              {
-                "was": "Kaffee- und Kuchenverkauf",
-                "wer": "2–4 Personen"
-              },
-              {
-                "was": "Kasse",
-                "wer": "2–3 Personen"
-              }
-            ]
-          },
-          {
-            "tag": "Samstag, 28.11.",
-            "zeit": "ab 14 Uhr",
-            "aufgaben": [
-              {
-                "was": "Abbau",
-                "wer": "6–8 Personen"
-              }
-            ]
-          }
-        ],
-        "sachen_titel": "Außerdem gesucht",
-        "sachen": [
-          "Kleiderstangen als Leihgabe (Freitag bringen, Samstag ab 16 Uhr abholen)",
-          "Kuchen, Muffins und Brezeln fürs Basar-Café – gern Samstag um 9 Uhr vorbeibringen"
-        ],
-        "dank": "Kleines Dankeschön: Wer hilft, darf am Samstag schon vor dem Einlass stöbern.",
-        "knopf": "Ich helfe beim Basar",
-        "formular": "https://tally.so/r/Ek9WXN"
-      }
-    ]
+    "aufruf": []
   },
   "news": [
     {
-      "datum": "23. November",
-      "titel": "Am Samstag ist Tespe Kinderbasar!",
-      "text": "28. November, 10 bis 14 Uhr in der Elbe-Grundschule, Früheinlass ab 9:30 Uhr für Schwangere und Eltern mit Tragebabys. Für den Samstag suchen wir noch Helfer für Aufsicht, Café, Kasse und Abbau – dazu Kuchenspenden und Kleiderstangen. Eintragen unter Helfen. Wer hilft, darf vor der Eröffnung stöbern."
+      "datum": "13. Dezember",
+      "titel": "Danke für den tollen Kinderbasar!",
+      "text": "Ein riesiges Dankeschön an alle Helfer, Kuchenbäcker und alle, die uns ihre Kleiderstangen geliehen haben. Ohne euch wäre der Basar nicht möglich gewesen – jeder Euro kommt den Kindern unserer Schule zugute."
+    },
+    {
+      "datum": "13. Dezember",
+      "titel": "Kinoabend am 18. Dezember – jetzt anmelden",
+      "text": "Einlass 17:30 Uhr, Film ab 18 Uhr. Der Kinoabend ist nur für Kinder von Schulvereinsmitgliedern – bitte meldet eure Kinder unter Termine an. Noch kein Mitglied? Unter „Mitglied werden“ seid ihr in zwei Minuten dabei, für 15 € im Jahr für die ganze Familie. Popcorn, Nachos und Getränke gibt es vor Ort für kleines Geld."
     },
     {
       "datum": "18. September",
@@ -131,7 +77,7 @@
     {
       "datum": "14. September",
       "titel": "Anmeldungen laufen jetzt über die App",
-      "text": "Kinderbasar, Kinoabend und die Beitrittserklärung – alles an einer Stelle, ohne Zettel im Ranzen."
+      "text": "Kinoabend, Beitrittserklärung und Helferliste – alles an einer Stelle, ohne Zettel im Ranzen."
     }
   ],
   "mehr": {
