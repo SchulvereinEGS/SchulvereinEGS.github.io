@@ -37,6 +37,10 @@
   .vorschau img{width:34px;height:34px;border-radius:8px;}
   .vorschau b{display:block;font-size:14.5px;}
   .vorschau span{font-size:13.5px;color:var(--ink-soft);}
+  .statistik{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-height:280px;overflow:auto;}
+  .statistik table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;}
+  .statistik th,.statistik td{text-align:left;padding:4px 6px;border-bottom:1px solid var(--line);}
+  .statistik th{font-weight:600;color:var(--ink-soft);position:sticky;top:0;background:var(--surface);}
 </style>
 </head>
 <body>
@@ -58,6 +62,7 @@
     <button class="voll" id="zaehlen" type="button" style="background:none;border:1.5px solid var(--brand);color:var(--brand)">Wie viele Empfänger?</button>
     <span class="klein" id="anzahl"></span>
   </div>
+  <div class="statistik" id="statistik" hidden></div>
 
   <div class="feld">
     <label for="titel">Titel</label>
@@ -126,11 +131,36 @@
       const a = await ruf('/anzahl', { passwort: $('passwort').value });
       if (a.status === 401) { $('anzahl').textContent = ''; melde('Das Passwort stimmt nicht.', false); return; }
       $('anzahl').textContent = a.daten.anzahl + ' Empfänger';
+      zeigeStatistik();
     } catch (e) {
       $('anzahl').textContent = '';
       melde('Der Versanddienst ist nicht erreichbar.', false);
     }
   });
+
+  async function zeigeStatistik() {
+    const kasten = $('statistik');
+    try {
+      const a = await ruf('/statistik', { passwort: $('passwort').value });
+      const tage = (a.daten && a.daten.tage) || [];
+      if (!a.daten.ok) { kasten.hidden = true; return; }
+      if (!tage.length) {
+        kasten.innerHTML = '<p class="klein">Noch keine Öffnungen gezählt – der Zähler läuft ab heute.</p>';
+        kasten.hidden = false; return;
+      }
+      const summe = (k) => tage.slice(0, 7).reduce((n, t) => n + t[k], 0);
+      const datum = (s) => { const [j, m, t] = s.split('-'); return `${t}.${m}.`; };
+      kasten.innerHTML = `
+        <p class="klein" style="margin-bottom:6px"><b>App geöffnet</b> – letzte 7 Tage:
+          ${summe('app')}× vom Startbildschirm, ${summe('browser')}× im Browser</p>
+        <table>
+          <tr><th>Tag</th><th>Startbildschirm</th><th>Browser</th></tr>
+          ${tage.map(t => `<tr><td>${datum(t.tag)}</td><td>${t.app}</td><td>${t.browser}${t.voll ? '+' : ''}</td></tr>`).join('')}
+        </table>
+        <p class="klein" style="margin-top:6px">Gezählt wird jedes Öffnen, nicht jede Person. Ohne Cookies und ohne Gerätekennung.</p>`;
+      kasten.hidden = false;
+    } catch (e) { kasten.hidden = true; }
+  }
 
   $('senden').addEventListener('click', async () => {
     if (!dienst) return;

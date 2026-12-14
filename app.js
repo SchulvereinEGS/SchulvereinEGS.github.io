@@ -649,6 +649,23 @@ async function starten() {
     return;
   }
   zeichne(daten);
+  oeffnungZaehlen(daten);
+}
+
+/* Zählt nur, DASS die App heute geöffnet wurde – und ob vom Startbildschirm oder im Browser.
+   Keine Cookies, keine Gerätekennung, nichts wird auf dem Gerät gespeichert.
+   Abschalten: in inhalte.json "zaehler": false setzen. */
+function oeffnungZaehlen(d) {
+  const dienst = d.push && d.push.dienst;
+  if (!dienst || d.zaehler === false) return;
+  const installiert = window.matchMedia('(display-mode: standalone)').matches
+    || window.navigator.standalone === true;
+  fetch(dienst + '/besuch', {
+    method: 'POST',
+    headers: { 'Content-Type': 'text/plain' },   // einfache Anfrage, keine Vorab-Prüfung nötig
+    body: JSON.stringify({ art: installiert ? 'app' : 'browser' }),
+    keepalive: true
+  }).catch(() => { /* offline – egal */ });
 }
 
 starten();
